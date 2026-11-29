@@ -1,21 +1,21 @@
 {
- "analysis_cutoff_utc": "2026-11-28T06:47:35Z",
+ "analysis_cutoff_utc": "2026-11-29T06:07:18Z",
  "observation_period": {
   "start": "2026-08-27",
   "end": "ongoing",
-  "interim_cutoff": "2026-11-28"
+  "interim_cutoff": "2026-11-29"
  },
  "totals": {
-  "total_events": 4684026,
-  "bad_json_lines": 45
+  "total_events": 4772435,
+  "bad_json_lines": 46
  },
  "sources": {
-  "unique_source_ips": 11398,
+  "unique_source_ips": 11477,
   "ipv6_events": 0,
   "top_source_net16_by_event_volume": [
    {
     "cidr": "109.160.0.0/16",
-    "events": 1848720
+    "events": 1889864
    },
    {
     "cidr": "200.62.0.0/16",
@@ -23,7 +23,7 @@
    },
    {
     "cidr": "77.239.0.0/16",
-    "events": 220543
+    "events": 220547
    },
    {
     "cidr": "192.145.0.0/16",
@@ -43,39 +43,39 @@
    },
    {
     "cidr": "195.178.0.0/16",
-    "events": 127074
+    "events": 132036
    }
   ]
  },
  "sessions": {
-  "unique_session_ids": 592454,
-  "session_connect_events": 592409,
+  "unique_session_ids": 602268,
+  "session_connect_events": 602223,
   "session_duration_seconds": {
-   "n_closed_matched": 592149,
-   "median": 2.259889,
+   "n_closed_matched": 601962,
+   "median": 2.257808,
    "max": 18022.218617,
-   "under_10s": 538283,
-   "unmatched_closes": 45
+   "under_10s": 547629,
+   "unmatched_closes": 46
   }
  },
  "protocols": {
-  "ssh": 4684026
+  "ssh": 4772435
  },
  "logins": {
-  "success_fake": 535913,
-  "failed": 1844,
+  "success_fake": 545400,
+  "failed": 1862,
   "top_usernames": [
    {
     "value": "root",
-    "count": 208628
+    "count": 212721
    },
    {
     "value": "ubuntu",
-    "count": 59968
+    "count": 60191
    },
    {
     "value": "admin",
-    "count": 36758
+    "count": 37979
    },
    {
     "value": "y2unix",
@@ -83,79 +83,79 @@
    },
    {
     "value": "user",
-    "count": 18603
+    "count": 18705
    },
    {
     "value": "deploy",
-    "count": 4093
+    "count": 4226
    },
    {
     "value": "test",
-    "count": 3240
+    "count": 3305
    },
    {
     "value": "user1",
-    "count": 2188
+    "count": 2268
    },
    {
     "value": "345gs5662d34",
-    "count": 2148
+    "count": 2152
    },
    {
     "value": "claude",
-    "count": 1897
+    "count": 1941
    }
   ],
   "top_passwords": [
    {
     "value": "123456",
-    "count": 14439
+    "count": 14757
    },
    {
     "value": "123",
-    "count": 7555
+    "count": 7734
    },
    {
     "value": "1234",
-    "count": 6895
+    "count": 7026
    },
    {
     "value": "12345678",
-    "count": 4190
+    "count": 4279
    },
    {
     "value": "1",
-    "count": 3426
+    "count": 3505
    },
    {
     "value": "root",
-    "count": 3167
+    "count": 3243
    },
    {
     "value": "password",
-    "count": 3136
+    "count": 3212
    },
    {
     "value": "12345",
-    "count": 3097
+    "count": 3164
    },
    {
     "value": "admin",
-    "count": 2946
+    "count": 2977
    },
    {
     "value": "123456789",
-    "count": 2369
+    "count": 2420
    }
   ]
  },
  "commands": {
-  "input_events": 574167,
-  "failed_command_events": 28053,
+  "input_events": 589714,
+  "failed_command_events": 29221,
   "top_commands": [
    {
     "input": "uname -s -v -n -r -m",
-    "count": 264038
+    "count": 269178
    },
    {
     "input": "echo -e \"\\x6F\\x6B\"",
@@ -163,11 +163,11 @@
    },
    {
     "input": "hostname",
-    "count": 7048
+    "count": 7070
    },
    {
     "input": "uname -a",
-    "count": 5249
+    "count": 5268
    },
    {
     "input": "echo xsec",
@@ -175,7 +175,7 @@
    },
    {
     "input": "whoami",
-    "count": 4115
+    "count": 4131
    },
    {
     "input": "/bin/./uname -s -v -n -r -m",
@@ -187,31 +187,31 @@
    },
    {
     "input": "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    "count": 3449
+    "count": 3561
    },
    {
-    "input": "pwd",
-    "count": 3384
+    "input": "cd ~ && rm -rf .ssh && mkdir .ssh && echo \"ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAQEArDp4cun2lhr4KUhBGE7VvAcwdli2a8dbnrTOrbMz1+5O73fcBOx8NVbUT0bUanUV9tJ2/9p7+vD0EpZ3Tz/+0kX34uAx1RV/75GVOmNx+9EuWOnvNoaJe0QXxziIg9eLBHpgLMuakb5+BgTFB+rKJAw9u9FSTDengvS8hX1kNFS4Mjux0hJOK8rvcEmPecjdySYMb66nylAKGwCEE6WEQHmd1mUPgHwGQ0hWCwsQk13yCGPK5w6hYp5zYkFnvlC8hGmd4Ww+u97k6pfTGTUbJk14ujvcD9iUKQTTWYYjIIu5PmUux5bsZ0R4WFwdIe6+i6rBLAsPKgAySVKPRK+oRw== mdrfckr\">>.ssh/authorized_keys && chmod -R go= ~/.ssh && cd ~",
+    "count": 3426
    }
   ]
  },
  "behavioral_command_categories": {
-  "shell-exec": 177661,
-  "other": 80495,
-  "discovery": 304731,
-  "destructive": 7878,
-  "persistence-privilege": 3297,
+  "shell-exec": 184539,
+  "other": 83801,
+  "discovery": 309982,
+  "destructive": 7986,
+  "persistence-privilege": 3301,
   "empty": 9,
   "downloader": 96
  },
  "downloads_uploads": {
-  "file_download_events": 3504,
+  "file_download_events": 3612,
   "file_download_failed_events": 0,
-  "file_upload_events": 1862,
+  "file_upload_events": 1864,
   "top_destfiles": [
    {
     "value": "/root/.ssh/authorized_keys",
-    "count": 1947
+    "count": 2021
    },
    {
     "value": "/home/ubuntu/.ssh/authorized_keys",
@@ -233,7 +233,7 @@
   "top_shasums": [
    {
     "value": "a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2",
-    "count": 3319
+    "count": 3426
    },
    {
     "value": "00b6f15c2274420217ed3098a9f5f00545bf1793d7a324fd18a7809cbbf5b12b",
@@ -246,31 +246,31 @@
   ]
  },
  "event_ids": {
-  "cowrie.session.connect": 592409,
-  "cowrie.client.version": 567012,
-  "cowrie.client.kex": 550184,
-  "cowrie.login.success": 535913,
-  "cowrie.session.params": 345840,
-  "cowrie.command.input": 574167,
-  "cowrie.log.closed": 345830,
-  "cowrie.session.closed": 592194,
-  "cowrie.direct-tcpip.request": 184203,
-  "cowrie.direct-tcpip.ja4h": 172659,
-  "cowrie.direct-tcpip.data": 178273,
-  "cowrie.command.failed": 28053,
-  "cowrie.session.file_download": 3504,
-  "cowrie.login.failed": 1844,
-  "cowrie.client.size": 6243,
-  "cowrie.client.var": 45,
-  "cowrie.direct-tcpip.ja4": 3023,
-  "cowrie.command.chpasswd": 28,
-  "cowrie.session.file_upload": 1862,
+  "cowrie.session.closed": 602008,
+  "cowrie.session.connect": 602223,
+  "cowrie.client.version": 576701,
+  "cowrie.client.kex": 559860,
+  "cowrie.login.success": 545400,
+  "cowrie.client.size": 6508,
+  "cowrie.direct-tcpip.request": 188038,
+  "cowrie.direct-tcpip.ja4h": 176336,
+  "cowrie.direct-tcpip.data": 182041,
+  "cowrie.session.params": 351608,
+  "cowrie.command.input": 589714,
+  "cowrie.command.failed": 29221,
+  "cowrie.log.closed": 351598,
+  "cowrie.session.file_download": 3612,
+  "cowrie.login.failed": 1862,
+  "cowrie.direct-tcpip.ja4": 3025,
+  "cowrie.client.var": 47,
+  "cowrie.command.chpasswd": 29,
+  "cowrie.session.file_upload": 1864,
   "cowrie.client.fingerprint": 695,
   "cowrie.client.malformed_packet": 27,
   "cowrie.command.success": 18
  },
  "collection": {
-  "files": 94,
+  "files": 95,
   "log_path_on_sensor": "/home/jack/honeypot/var/log/cowrie/cowrie.json*",
   "per_day_utc": {
    "2026-08-27": 964,
@@ -366,10 +366,11 @@
    "2026-11-25": 21886,
    "2026-11-26": 21039,
    "2026-11-27": 60268,
-   "2026-11-28": 8885
+   "2026-11-28": 72515,
+   "2026-11-29": 24779
   },
-  "sensor_uptime_note": "Continuous daily log files 2026-08-27 through 2026-11-28, no missing days observed",
-  "bad_json_lines": 45
+  "sensor_uptime_note": "Continuous daily log files 2026-08-27 through 2026-11-29, no missing days observed",
+  "bad_json_lines": 46
  },
  "stack": {
   "cowrie": "3.0.13",

@@ -21,28 +21,28 @@ Use it to:
 No attribution, no hype: just counts of what hit the sensor, refreshed daily.
 
 <!-- METRICS:START -->
-## Collected Data: refreshed every 24 hours (last run `2026-11-28 UTC`)
+## Collected Data: refreshed every 24 hours (last run `2026-11-29 UTC`)
 
 `2026-08-27` → `ongoing` · Cowrie `3.0.13` · SSH-only · `ap-hyderabad-1`.
 
 | Total events | Unique IPs | Sessions | Fake logins | Commands | Downloads (+uploads) |
 |---|---|---|---|---|---|
-| `4,684,026` | `11,398` | `592,409` | `535,913` / 1,844 failed | `574,167` (+28,053 failed) | `3,504` (+1,862 uploads) |
+| `4,772,435` | `11,477` | `602,223` | `545,400` / 1,862 failed | `589,714` (+29,221 failed) | `3,612` (+1,864 uploads) |
 
 | # | Top username | Top password | Top command |
 |---|---|---|---|
-| 1 | `root` (208,628) | `123456` (14,439) | `uname -s -v -n -r -m` (264,038) |
-| 2 | `ubuntu` (59,968) | `123` (7,555) | `echo -e "\x6F\x6B"` (11,273) |
-| 3 | `admin` (36,758) | `1234` (6,895) | `hostname` (7,048) |
-| 4 | `y2unix` (18,853) | `12345678` (4,190) | `uname -a` (5,249) |
-| 5 | `user` (18,603) | `1` (3,426) | `echo xsec` (4,818) |
+| 1 | `root` (212,721) | `123456` (14,757) | `uname -s -v -n -r -m` (269,178) |
+| 2 | `ubuntu` (60,191) | `123` (7,734) | `echo -e "\x6F\x6B"` (11,273) |
+| 3 | `admin` (37,979) | `1234` (7,026) | `hostname` (7,070) |
+| 4 | `y2unix` (18,853) | `12345678` (4,279) | `uname -a` (5,268) |
+| 5 | `user` (18,705) | `1` (3,505) | `echo xsec` (4,818) |
 
 Key findings:
 
 - Median session `2.3s` (91% under 10s): mostly automated scanning, not humans.
 - `53%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
 - Repeated persistence probes writing toward `authorized_keys` (hash `a8460f44……`, content withheld).
-- Busiest /16 by volume: `109.160.0.0/16` (1,848,720 events): volume only, never attribution.
+- Busiest /16 by volume: `109.160.0.0/16` (1,889,864 events): volume only, never attribution.
 
 ![Session funnel](diagrams/session-funnel.png)
 ![Activity timeline](diagrams/activity-timeline.png)
