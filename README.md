@@ -21,28 +21,28 @@ Use it to:
 No attribution, no hype: just counts of what hit the sensor, refreshed daily.
 
 <!-- METRICS:START -->
-## Collected Data: refreshed every 24 hours (last run `2026-12-02 UTC`)
+## Collected Data: refreshed every 24 hours (last run `2026-12-04 UTC`)
 
 `2026-08-27` → `ongoing` · Cowrie `3.0.13` · SSH-only · `ap-hyderabad-1`.
 
 | Total events | Unique IPs | Sessions | Fake logins | Commands | Downloads (+uploads) |
 |---|---|---|---|---|---|
-| `5,009,384` | `11,781` | `626,130` | `568,442` / 1,919 failed | `635,841` (+33,580 failed) | `3,927` (+1,868 uploads) |
+| `5,128,850` | `11,903` | `638,710` | `580,653` / 1,949 failed | `658,685` (+35,234 failed) | `4,005` (+1,869 uploads) |
 
 | # | Top username | Top password | Top command |
 |---|---|---|---|
-| 1 | `root` (221,357) | `123456` (15,196) | `uname -s -v -n -r -m` (274,291) |
-| 2 | `ubuntu` (62,065) | `123` (7,962) | `echo -e "\x6F\x6B"` (11,273) |
-| 3 | `admin` (42,707) | `1234` (7,216) | `hostname` (7,179) |
-| 4 | `y2unix` (18,853) | `12345678` (4,409) | `uname -a` (5,382) |
-| 5 | `user` (18,832) | `1` (3,597) | `echo xsec` (4,818) |
+| 1 | `root` (225,664) | `123456` (15,661) | `uname -s -v -n -r -m` (280,711) |
+| 2 | `ubuntu` (62,514) | `123` (8,189) | `echo -e "\x6F\x6B"` (11,273) |
+| 3 | `admin` (44,501) | `1234` (7,406) | `hostname` (7,262) |
+| 4 | `user` (19,082) | `12345678` (4,523) | `uname -a` (5,452) |
+| 5 | `y2unix` (18,853) | `0` (4,028) | `/bin/./uname -s -v -n -r -m` (5,105) |
 
 Key findings:
 
 - Median session `2.2s` (91% under 10s): mostly automated scanning, not humans.
-- `50%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
+- `49%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
 - Repeated persistence probes writing toward `authorized_keys` (hash `a8460f44……`, content withheld).
-- Busiest /16 by volume: `109.160.0.0/16` (1,920,532 events): volume only, never attribution.
+- Busiest /16 by volume: `109.160.0.0/16` (1,941,104 events): volume only, never attribution.
 
 ![Session funnel](diagrams/session-funnel.png)
 ![Activity timeline](diagrams/activity-timeline.png)
