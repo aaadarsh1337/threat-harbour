@@ -21,28 +21,28 @@ Use it to:
 No attribution, no hype: just counts of what hit the sensor, refreshed daily.
 
 <!-- METRICS:START -->
-## Collected Data: refreshed every 24 hours (last run `2026-12-06 UTC`)
+## Collected Data: refreshed every 24 hours (last run `2026-12-07 UTC`)
 
 `2026-08-27` → `ongoing` · Cowrie `3.0.13` · SSH-only · `ap-hyderabad-1`.
 
 | Total events | Unique IPs | Sessions | Fake logins | Commands | Downloads (+uploads) |
 |---|---|---|---|---|---|
-| `5,245,046` | `12,058` | `649,801` | `591,149` / 2,057 failed | `689,221` (+37,848 failed) | `4,058` (+1,872 uploads) |
+| `5,317,705` | `12,304` | `656,738` | `597,582` / 2,111 failed | `708,565` (+39,597 failed) | `4,082` (+1,872 uploads) |
 
 | # | Top username | Top password | Top command |
 |---|---|---|---|
-| 1 | `root` (229,097) | `123456` (16,095) | `uname -s -v -n -r -m` (286,080) |
-| 2 | `ubuntu` (62,690) | `123` (8,381) | `echo -e "\x6F\x6B"` (11,273) |
-| 3 | `admin` (45,173) | `1234` (7,595) | `hostname` (7,318) |
-| 4 | `user` (19,225) | `0` (5,184) | `/bin/./uname -s -v -n -r -m` (5,529) |
-| 5 | `y2unix` (18,853) | `12345678` (4,637) | `uname -a` (5,495) |
+| 1 | `root` (230,507) | `123456` (16,289) | `uname -s -v -n -r -m` (288,648) |
+| 2 | `ubuntu` (63,163) | `123` (8,480) | `echo -e "\x6F\x6B"` (11,273) |
+| 3 | `admin` (45,782) | `1234` (7,690) | `hostname` (7,344) |
+| 4 | `user` (19,308) | `0` (6,247) | `/bin/./uname -s -v -n -r -m` (5,638) |
+| 5 | `y2unix` (18,853) | `12345678` (4,711) | `uname -a` (5,522) |
 
 Key findings:
 
 - Median session `2.2s` (91% under 10s): mostly automated scanning, not humans.
-- `48%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
+- `47%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
 - Repeated persistence probes writing toward `authorized_keys` (hash `a8460f44……`, content withheld).
-- Busiest /16 by volume: `109.160.0.0/16` (1,951,390 events): volume only, never attribution.
+- Busiest /16 by volume: `109.160.0.0/16` (1,971,962 events): volume only, never attribution.
 
 ![Session funnel](diagrams/session-funnel.png)
 ![Activity timeline](diagrams/activity-timeline.png)
