@@ -21,26 +21,26 @@ Use it to:
 No attribution, no hype: just counts of what hit the sensor, refreshed daily.
 
 <!-- METRICS:START -->
-## Collected Data: refreshed every 24 hours (last run `2026-12-08 UTC`)
+## Collected Data: refreshed every 24 hours (last run `2026-12-09 UTC`)
 
 `2026-08-27` → `ongoing` · Cowrie `3.0.13` · SSH-only · `ap-hyderabad-1`.
 
 | Total events | Unique IPs | Sessions | Fake logins | Commands | Downloads (+uploads) |
 |---|---|---|---|---|---|
-| `5,368,207` | `12,434` | `661,762` | `602,223` / 2,172 failed | `720,292` (+40,696 failed) | `4,101` (+1,872 uploads) |
+| `5,398,465` | `12,522` | `665,203` | `605,413` / 2,186 failed | `723,379` (+40,974 failed) | `4,107` (+1,874 uploads) |
 
 | # | Top username | Top password | Top command |
 |---|---|---|---|
-| 1 | `root` (231,399) | `123456` (16,379) | `uname -s -v -n -r -m` (289,932) |
-| 2 | `ubuntu` (63,878) | `123` (8,525) | `echo -e "\x6F\x6B"` (11,273) |
-| 3 | `admin` (46,338) | `1234` (7,740) | `hostname` (7,379) |
-| 4 | `user` (19,639) | `0` (6,774) | `/bin/./uname -s -v -n -r -m` (5,658) |
-| 5 | `y2unix` (18,853) | `12345678` (4,739) | `uname -a` (5,541) |
+| 1 | `root` (231,782) | `123456` (16,385) | `uname -s -v -n -r -m` (289,932) |
+| 2 | `ubuntu` (64,745) | `123` (8,526) | `echo -e "\x6F\x6B"` (11,273) |
+| 3 | `admin` (46,385) | `1234` (7,757) | `hostname` (7,412) |
+| 4 | `user` (20,458) | `0` (7,017) | `/bin/./uname -s -v -n -r -m` (5,874) |
+| 5 | `y2unix` (18,860) | `12345678` (4,742) | `uname -a` (5,571) |
 
 Key findings:
 
 - Median session `2.2s` (91% under 10s): mostly automated scanning, not humans.
-- `47%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
+- `46%` of commands are discovery/fingerprinting (`uname`, `hostname`, `whoami`).
 - Repeated persistence probes writing toward `authorized_keys` (hash `a8460f44……`, content withheld).
 - Busiest /16 by volume: `109.160.0.0/16` (1,971,962 events): volume only, never attribution.
 
