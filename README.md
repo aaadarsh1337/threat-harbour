@@ -21,21 +21,21 @@ Use it to:
 No attribution, no hype: just counts of what hit the sensor, refreshed daily.
 
 <!-- METRICS:START -->
-## Collected Data: refreshed every 24 hours (last run `2026-12-11 UTC`)
+## Collected Data: refreshed every 24 hours (last run `2026-12-12 UTC`)
 
 `2026-08-27` → `ongoing` · Cowrie `3.0.13` · SSH-only · `ap-hyderabad-1`.
 
 | Total events | Unique IPs | Sessions | Fake logins | Commands | Downloads (+uploads) |
 |---|---|---|---|---|---|
-| `5,454,785` | `12,667` | `670,455` | `608,861` / 2,216 failed | `744,602` (+43,060 failed) | `4,135` (+1,876 uploads) |
+| `5,503,250` | `12,737` | `675,984` | `613,447` / 2,244 failed | `751,464` (+43,520 failed) | `4,146` (+1,876 uploads) |
 
 | # | Top username | Top password | Top command |
 |---|---|---|---|
-| 1 | `root` (233,339) | `123456` (16,482) | `uname -s -v -n -r -m` (290,430) |
-| 2 | `ubuntu` (64,828) | `123` (8,567) | `echo -e "\x6F\x6B"` (11,273) |
-| 3 | `admin` (46,567) | `0` (7,862) | `hostname` (7,577) |
-| 4 | `user` (20,496) | `1234` (7,819) | `/bin/./uname -s -v -n -r -m` (6,013) |
-| 5 | `y2unix` (18,860) | `12345678` (4,782) | `uname -a` (5,697) |
+| 1 | `root` (234,842) | `123456` (16,590) | `uname -s -v -n -r -m` (291,710) |
+| 2 | `ubuntu` (65,097) | `0` (9,497) | `echo -e "\x6F\x6B"` (11,273) |
+| 3 | `admin` (46,663) | `123` (8,629) | `hostname` (7,723) |
+| 4 | `user` (20,528) | `1234` (7,863) | `/bin/./uname -s -v -n -r -m` (6,343) |
+| 5 | `y2unix` (18,993) | `12345678` (4,813) | `uname -a` (5,821) |
 
 Key findings:
 

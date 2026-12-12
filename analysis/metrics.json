@@ -1,16 +1,16 @@
 {
- "analysis_cutoff_utc": "2026-12-11T14:06:02Z",
+ "analysis_cutoff_utc": "2026-12-12T14:03:33Z",
  "observation_period": {
   "start": "2026-08-27",
   "end": "ongoing",
-  "interim_cutoff": "2026-12-11"
+  "interim_cutoff": "2026-12-12"
  },
  "totals": {
-  "total_events": 5454785,
+  "total_events": 5503250,
   "bad_json_lines": 53
  },
  "sources": {
-  "unique_source_ips": 12667,
+  "unique_source_ips": 12737,
   "ipv6_events": 0,
   "top_source_net16_by_event_volume": [
    {
@@ -19,19 +19,19 @@
    },
    {
     "cidr": "77.239.0.0/16",
-    "events": 306881
+    "events": 317148
    },
    {
     "cidr": "200.62.0.0/16",
     "events": 249296
    },
    {
-    "cidr": "195.178.0.0/16",
-    "events": 196987
+    "cidr": "92.118.0.0/16",
+    "events": 199312
    },
    {
-    "cidr": "92.118.0.0/16",
-    "events": 196040
+    "cidr": "195.178.0.0/16",
+    "events": 197965
    },
    {
     "cidr": "192.145.0.0/16",
@@ -48,114 +48,114 @@
   ]
  },
  "sessions": {
-  "unique_session_ids": 670508,
-  "session_connect_events": 670455,
+  "unique_session_ids": 676037,
+  "session_connect_events": 675984,
   "session_duration_seconds": {
-   "n_closed_matched": 670191,
-   "median": 2.243791,
+   "n_closed_matched": 675721,
+   "median": 2.248052,
    "max": 18022.218617,
-   "under_10s": 612106,
-   "unmatched_closes": 54
+   "under_10s": 616100,
+   "unmatched_closes": 53
   }
  },
  "protocols": {
-  "ssh": 5454785
+  "ssh": 5503250
  },
  "logins": {
-  "success_fake": 608861,
-  "failed": 2216,
+  "success_fake": 613447,
+  "failed": 2244,
   "top_usernames": [
    {
     "value": "root",
-    "count": 233339
+    "count": 234842
    },
    {
     "value": "ubuntu",
-    "count": 64828
+    "count": 65097
    },
    {
     "value": "admin",
-    "count": 46567
+    "count": 46663
    },
    {
     "value": "user",
-    "count": 20496
+    "count": 20528
    },
    {
     "value": "y2unix",
-    "count": 18860
+    "count": 18993
    },
    {
     "value": "0",
-    "count": 7351
+    "count": 8984
    },
    {
     "value": "deploy",
-    "count": 4663
+    "count": 4688
    },
    {
     "value": "test",
-    "count": 3659
+    "count": 3681
    },
    {
     "value": "user1",
-    "count": 2507
+    "count": 2520
    },
    {
     "value": "345gs5662d34",
-    "count": 2199
+    "count": 2203
    }
   ],
   "top_passwords": [
    {
     "value": "123456",
-    "count": 16482
-   },
-   {
-    "value": "123",
-    "count": 8567
+    "count": 16590
    },
    {
     "value": "0",
-    "count": 7862
+    "count": 9497
+   },
+   {
+    "value": "123",
+    "count": 8629
    },
    {
     "value": "1234",
-    "count": 7819
+    "count": 7863
    },
    {
     "value": "12345678",
-    "count": 4782
+    "count": 4813
    },
    {
     "value": "1",
-    "count": 3860
+    "count": 3891
    },
    {
     "value": "password",
-    "count": 3668
+    "count": 3687
    },
    {
     "value": "root",
-    "count": 3612
+    "count": 3642
    },
    {
     "value": "12345",
-    "count": 3555
+    "count": 3576
    },
    {
     "value": "admin",
-    "count": 3333
+    "count": 3356
    }
   ]
  },
  "commands": {
-  "input_events": 744602,
-  "failed_command_events": 43060,
+  "input_events": 751464,
+  "failed_command_events": 43520,
   "top_commands": [
    {
     "input": "uname -s -v -n -r -m",
-    "count": 290430
+    "count": 291710
    },
    {
     "input": "echo -e \"\\x6F\\x6B\"",
@@ -163,15 +163,15 @@
    },
    {
     "input": "hostname",
-    "count": 7577
+    "count": 7723
    },
    {
     "input": "/bin/./uname -s -v -n -r -m",
-    "count": 6013
+    "count": 6343
    },
    {
     "input": "uname -a",
-    "count": 5697
+    "count": 5821
    },
    {
     "input": "echo xsec",
@@ -179,15 +179,15 @@
    },
    {
     "input": "whoami",
-    "count": 4414
+    "count": 4512
    },
    {
     "input": "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    "count": 4055
+    "count": 4062
    },
    {
     "input": "cd ~ && rm -rf .ssh && mkdir .ssh && echo \"ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAQEArDp4cun2lhr4KUhBGE7VvAcwdli2a8dbnrTOrbMz1+5O73fcBOx8NVbUT0bUanUV9tJ2/9p7+vD0EpZ3Tz/+0kX34uAx1RV/75GVOmNx+9EuWOnvNoaJe0QXxziIg9eLBHpgLMuakb5+BgTFB+rKJAw9u9FSTDengvS8hX1kNFS4Mjux0hJOK8rvcEmPecjdySYMb66nylAKGwCEE6WEQHmd1mUPgHwGQ0hWCwsQk13yCGPK5w6hYp5zYkFnvlC8hGmd4Ww+u97k6pfTGTUbJk14ujvcD9iUKQTTWYYjIIu5PmUux5bsZ0R4WFwdIe6+i6rBLAsPKgAySVKPRK+oRw== mdrfckr\">>.ssh/authorized_keys && chmod -R go= ~/.ssh && cd ~",
-    "count": 3909
+    "count": 3915
    },
    {
     "input": "export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:$PATH\nuname=$(uname -s -v -n -m 2>/dev/null || /bin/uname -s -v -n -m 2>/dev/null || /usr/bin/uname -s -v -n -m 2>/dev/null || busybox uname -s -v -n -m 2>/dev/null || ( [ -f /proc/version ] && head -1 /proc/version | cut -d' ' -f1 ) || ( [ -f /etc/os-release ] && grep '^ID=' /etc/os-release | cut -d= -f2 | tr -d '\"' ) || echo \"\")\narch=$(uname -m 2>/dev/null || /bin/uname -m 2>/dev/null || /usr/bin/uname -m 2>/dev/null || busybox uname -m 2>/dev/null || ( [ -f /proc/cpuinfo ] && grep -q \"lm\" /proc/cpuinfo && echo x86_64 ) || ( [ -f /proc/cpuinfo ] && grep -q \"CPU architecture: 8\" /proc/cpuinfo && echo aarch64 ) || ( [ -f /proc/cpuinfo ] && grep -q \"CPU architecture: 7\" /proc/cpuinfo && echo armv7l ) || echo \"\")\nuptime=$(cat /proc/uptime 2>/dev/null || busybox cat /proc/uptime 2>/dev/null)\ncpus=$(nproc 2>/dev/null || /usr/bin/nproc 2>/dev/null || busybox nproc 2>/dev/null || grep -c \"^processor\" /proc/cpuinfo 2>/dev/null)\ncpu_model=$( { lscpu 2>/dev/null | awk -F: '/Model name/ {print $2}'; grep -m1 -E \"^model name\" /proc/cpuinfo 2>/dev/null | cut -d: -f2-; grep -m1 -E \"^Hardware\" /proc/cpuinfo 2>/dev/null | cut -d: -f2-; cat /proc/device-tree/model 2>/dev/null; } | sed '/^$/d; /unknown/d; s/^[[:space:]]*//; s/[[:space:]]*$//; s/ AArch64 Processor$//; s/ Processor$//; s/ CPU$//' | head -1 )\ngpu_info=$( (lspci 2>/dev/null | grep -i vga; lspci 2>/dev/null | grep -i nvidia; busybox lspci 2>/dev/null | grep -i vga; busybox lspci 2>/dev/null | grep -i nvidia) 2>/dev/null )\nlast_output=$(last 2>/dev/null)\nfilter_output=$( ( export LANG=C LC_ALL=C; echo '===SHELL_BEHAVIOR==='; printf 'path_err='; ( ./xxxxxx 2>&1 || true ) | ( head -c 250 2>/dev/null || busybox head -c 250 2>/dev/null || dd bs=250 count=1 2>/dev/null ) | ( tr -d '\\n' 2>/dev/null || busybox tr -d '\\n' 2>/dev/null || cat ); printf '\\n'; printf 'cmd_err='; ( xxxxxx 2>&1 || true ) | ( head -c 250 2>/dev/null || busybox head -c 250 2>/dev/null || dd bs=250 count=1 2>/dev/null ) | ( tr -d '\\n' 2>/dev/null || busybox tr -d '\\n' 2>/dev/null || cat ); printf '\\n'; printf 'execute_err='; out=$(bash -c 'printf \"#!/bin/bash\\necho \\\"xxxxxx\\\"\\n\" > filter && chmod +x filter && ./filter && rm -rf filter' 2>&1); case \"$out\" in *xxxxxx*) ;; *) out=$(/bin/bash -c 'printf \"#!/bin/bash\\necho \\\"xxxxxx\\\"\\n\" > filter && chmod +x filter && ./filter && rm -rf filter' 2>&1); case \"$out\" in *xxxxxx*) ;; *) out=$(/usr/bin/bash -c 'printf \"#!/bin/bash\\necho \\\"xxxxxx\\\"\\n\" > filter && chmod +x filter && ./filter && rm -rf filter' 2>&1); case \"$out\" in *xxxxxx*) ;; *) out=$(busybox sh -c 'printf \"#!/bin/sh\\necho \\\"xxxxxx\\\"\\n\" > filter && chmod +x filter && ./filter && rm -rf filter' 2>&1 || sh -c 'printf \"#!/bin/sh\\necho \\\"xxxxxx\\\"\\n\" > filter && chmod +x filter && ./filter && rm -rf filter' 2>&1); esac; esac; esac; printf '%s' \"$out\" | ( head -c 250 2>/dev/null || busybox head -c 250 2>/dev/null || dd bs=250 count=1 2>/dev/null ) | ( tr -d '\\n' 2>/dev/null || busybox tr -d '\\n' 2>/dev/null || cat ); printf '\\n'; echo '===DONE===' ) 2>&1 )\necho \"UNAME:$uname\"\necho \"ARCH:$arch\"\necho \"UPTIME:$uptime\"\necho \"CPUS:$cpus\"\necho \"CPU_MODEL:$cpu_model\"\necho \"GPU:$gpu_info\"\necho \"LAST:$last_output\"\necho \"FILTER:$filter_output\"",
@@ -196,22 +196,22 @@
   ]
  },
  "behavioral_command_categories": {
-  "discovery": 337387,
-  "other": 124279,
-  "shell-exec": 270966,
-  "destructive": 8474,
-  "persistence-privilege": 3391,
+  "discovery": 339830,
+  "other": 125702,
+  "shell-exec": 273950,
+  "destructive": 8480,
+  "persistence-privilege": 3397,
   "empty": 9,
   "downloader": 96
  },
  "downloads_uploads": {
-  "file_download_events": 4135,
+  "file_download_events": 4146,
   "file_download_failed_events": 0,
   "file_upload_events": 1876,
   "top_destfiles": [
    {
     "value": "/root/.ssh/authorized_keys",
-    "count": 2369
+    "count": 2370
    },
    {
     "value": "/home/ubuntu/.ssh/authorized_keys",
@@ -233,7 +233,7 @@
   "top_shasums": [
    {
     "value": "a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2",
-    "count": 3909
+    "count": 3915
    },
    {
     "value": "00b6f15c2274420217ed3098a9f5f00545bf1793d7a324fd18a7809cbbf5b12b",
@@ -246,22 +246,22 @@
   ]
  },
  "event_ids": {
-  "cowrie.session.params": 383879,
-  "cowrie.command.input": 744602,
-  "cowrie.log.closed": 383868,
-  "cowrie.session.closed": 670245,
-  "cowrie.session.connect": 670455,
-  "cowrie.client.version": 641703,
-  "cowrie.client.kex": 624606,
-  "cowrie.login.success": 608861,
-  "cowrie.direct-tcpip.request": 228880,
-  "cowrie.direct-tcpip.ja4h": 210710,
-  "cowrie.direct-tcpip.data": 221502,
-  "cowrie.direct-tcpip.ja4": 3367,
-  "cowrie.command.failed": 43060,
-  "cowrie.client.size": 9828,
-  "cowrie.login.failed": 2216,
-  "cowrie.session.file_download": 4135,
+  "cowrie.session.connect": 675984,
+  "cowrie.client.version": 646411,
+  "cowrie.client.kex": 629292,
+  "cowrie.login.success": 613447,
+  "cowrie.session.params": 386574,
+  "cowrie.command.input": 751464,
+  "cowrie.log.closed": 386563,
+  "cowrie.session.closed": 675774,
+  "cowrie.direct-tcpip.request": 232456,
+  "cowrie.direct-tcpip.ja4h": 214138,
+  "cowrie.direct-tcpip.data": 225046,
+  "cowrie.command.failed": 43520,
+  "cowrie.login.failed": 2244,
+  "cowrie.client.size": 9942,
+  "cowrie.direct-tcpip.ja4": 3381,
+  "cowrie.session.file_download": 4146,
   "cowrie.client.var": 49,
   "cowrie.command.chpasswd": 34,
   "cowrie.session.file_upload": 1876,
@@ -270,7 +270,7 @@
   "cowrie.command.success": 18
  },
  "collection": {
-  "files": 107,
+  "files": 108,
   "log_path_on_sensor": "/home/jack/honeypot/var/log/cowrie/cowrie.json*",
   "per_day_utc": {
    "2026-08-27": 964,
@@ -379,9 +379,10 @@
    "2026-12-08": 49654,
    "2026-12-09": 27742,
    "2026-12-10": 29414,
-   "2026-12-11": 9920
+   "2026-12-11": 26521,
+   "2026-12-12": 31864
   },
-  "sensor_uptime_note": "Continuous daily log files 2026-08-27 through 2026-12-11, no missing days observed",
+  "sensor_uptime_note": "Continuous daily log files 2026-08-27 through 2026-12-12, no missing days observed",
   "bad_json_lines": 53
  },
  "stack": {
