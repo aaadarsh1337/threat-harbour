@@ -1,13 +1,13 @@
-# Analysis summary (rolling snapshot, cutoff 2026-12-12T14:03:33Z)
+# Analysis summary (rolling snapshot, cutoff 2026-12-13T12:08:34Z)
 
 Sensor is **still running**: this file regenerates every 24 hours.
 Observation: `2026-08-27` → `ongoing`. Numbers below are a snapshot at
-`2026-12-12T14:03:33Z` (5,503,250 events).
+`2026-12-13T12:08:34Z` (5,537,414 events).
 
 ## Source
 
 - Cowrie JSONL on sensor: `/home/jack/honeypot/var/log/cowrie/cowrie.json*`
-  (108 files, 53 malformed lines): the same files Promtail ships to Loki
+  (109 files, 54 malformed lines): the same files Promtail ships to Loki
   (`job="cowrie"`).
 - Parser: `scripts/parse_remote.py` (stdlib only, deployed fresh each run);
   renderer: `scripts/render.py`. Aggregates only. Raw logs stay on the
@@ -17,22 +17,21 @@ Observation: `2026-08-27` → `ongoing`. Numbers below are a snapshot at
 
 | Metric | Value |
 |---|---|
-| Total events | 5,503,250 |
-| Unique source IPs | 12,737 |
-| Sessions (`cowrie.session.connect`) | 675,984 |
-| SSH events | 5,503,250 (100%) |
-| Fake successful logins (`cowrie.login.success`) | 613,447 |
-| Failed logins | 2,244 |
-| Command-input events | 751,464 (+43,520 `command.failed`) |
-| File-download events | 4,146 |
-| File-upload events | 1,876 |
-| Session duration median (n=675,721 matched close) | 2.2s; 616,100 < 10s; max ~18,022s |
+| Total events | 5,537,414 |
+| Unique source IPs | 12,796 |
+| Sessions (`cowrie.session.connect`) | 679,011 |
+| SSH events | 5,537,414 (100%) |
+| Fake successful logins (`cowrie.login.success`) | 616,229 |
+| Failed logins | 2,259 |
+| Command-input events | 763,179 (+44,549 `command.failed`) |
+| File-download events | 4,153 |
+| File-upload events | 1,877 |
+| Session duration median (n=678,748 matched close) | 2.2s; 618,813 < 10s; max ~18,022s |
 
 ## Events per UTC day
 
 | Day (UTC) | Events |
 |---|---|
-| `2026-11-13` | 117,727 |
 | `2026-11-14` | 100,818 |
 | `2026-11-15` | 81,958 |
 | `2026-11-16` | 81,178 |
@@ -61,10 +60,11 @@ Observation: `2026-08-27` → `ongoing`. Numbers below are a snapshot at
 | `2026-12-09` | 27,742 |
 | `2026-12-10` | 29,414 |
 | `2026-12-11` | 26,521 |
-| `2026-12-12` | 31,864 |
+| `2026-12-12` | 41,143 |
+| `2026-12-13` | 24,885 |
 
 <details>
-<summary>Older days (78 days, click to expand)</summary>
+<summary>Older days (79 days, click to expand)</summary>
 
 | Day (UTC) | Events |
 |---|---|
@@ -146,67 +146,68 @@ Observation: `2026-08-27` → `ongoing`. Numbers below are a snapshot at
 | `2026-11-10` | 144,307 |
 | `2026-11-11` | 113,159 |
 | `2026-11-12` | 82,265 |
+| `2026-11-13` | 117,727 |
 
 </details>
 
-`2026-12-12` is partial at cutoff: do not annualize.
+`2026-12-13` is partial at cutoff: do not annualize.
 
 ### Top usernames
 
 | # | Value | Tries |
 |---|---|---|
-| 1 | `root` | 234,842 |
-| 2 | `ubuntu` | 65,097 |
-| 3 | `admin` | 46,663 |
-| 4 | `user` | 20,528 |
+| 1 | `root` | 236,246 |
+| 2 | `ubuntu` | 65,179 |
+| 3 | `admin` | 46,895 |
+| 4 | `user` | 20,555 |
 | 5 | `y2unix` | 18,993 |
-| 6 | `0` | 8,984 |
-| 7 | `deploy` | 4,688 |
-| 8 | `test` | 3,681 |
-| 9 | `user1` | 2,520 |
-| 10 | `345gs5662d34` | 2,203 |
+| 6 | `0` | 9,212 |
+| 7 | `deploy` | 4,711 |
+| 8 | `test` | 3,700 |
+| 9 | `user1` | 2,533 |
+| 10 | `345gs5662d34` | 2,208 |
 
 ### Top passwords
 
 | # | Value | Tries |
 |---|---|---|
-| 1 | `123456` | 16,590 |
-| 2 | `0` | 9,497 |
-| 3 | `123` | 8,629 |
-| 4 | `1234` | 7,863 |
-| 5 | `12345678` | 4,813 |
-| 6 | `1` | 3,891 |
-| 7 | `password` | 3,687 |
-| 8 | `root` | 3,642 |
-| 9 | `12345` | 3,576 |
-| 10 | `admin` | 3,356 |
+| 1 | `123456` | 16,687 |
+| 2 | `0` | 9,727 |
+| 3 | `123` | 8,687 |
+| 4 | `1234` | 7,912 |
+| 5 | `12345678` | 4,853 |
+| 6 | `1` | 3,915 |
+| 7 | `password` | 3,719 |
+| 8 | `root` | 3,664 |
+| 9 | `12345` | 3,605 |
+| 10 | `admin` | 3,374 |
 
 ### Top commands
 
 | # | Value | Tries |
 |---|---|---|
-| 1 | `uname -s -v -n -r -m` | 291,710 |
+| 1 | `uname -s -v -n -r -m` | 292,994 |
 | 2 | `echo -e "\x6F\x6B"` | 11,273 |
-| 3 | `hostname` | 7,723 |
+| 3 | `hostname` | 7,832 |
 | 4 | `/bin/./uname -s -v -n -r -m` | 6,343 |
-| 5 | `uname -a` | 5,821 |
+| 5 | `uname -a` | 5,904 |
 | 6 | `echo xsec` | 4,818 |
-| 7 | `whoami` | 4,512 |
-| 8 | `cd ~; chattr -ia .ssh; lockr -ia .ssh` | 4,062 |
-| 9 | `cd ~ && rm -rf .ssh && mkdir .ssh && echo "ssh-rsa AAAAB3Nza…` | 3,915 |
-| 10 | `export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bi…` | 3,672 |
+| 7 | `whoami` | 4,575 |
+| 8 | `cd ~; chattr -ia .ssh; lockr -ia .ssh` | 4,069 |
+| 9 | `cd ~ && rm -rf .ssh && mkdir .ssh && echo "ssh-rsa AAAAB3Nza…` | 3,922 |
+| 10 | `pwd` | 3,733 |
 
 ### Command categories
 
 | Category | Events |
 |---|---|
-| `destructive` | 8,480 |
-| `discovery` | 339,830 |
+| `destructive` | 8,487 |
+| `discovery` | 341,719 |
 | `downloader` | 96 |
 | `empty` | 9 |
-| `other` | 125,702 |
+| `other` | 128,834 |
 | `persistence-privilege` | 3,397 |
-| `shell-exec` | 273,950 |
+| `shell-exec` | 280,637 |
 
 ## Limitations that shape these numbers
 
