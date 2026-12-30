@@ -1,12 +1,12 @@
-# Evidence manifest (rolling snapshot, cutoff 2026-12-29T06:21:48Z)
+# Evidence manifest (rolling snapshot, cutoff 2026-12-30T05:27:18Z)
 
 Raw Cowrie logs are **retained on the sensor only** and are not published.
 This manifest lets a reviewer re-derive `analysis/metrics.json`.
 
 ## Dataset
 
-- Host path: `/home/jack/honeypot/var/log/cowrie/cowrie.json*` (125 files)
-- Total lines: 6,071,838 (60 malformed)
+- Host path: `/home/jack/honeypot/var/log/cowrie/cowrie.json*` (126 files)
+- Total lines: 6,087,073 (60 malformed)
 - Cowrie: `3.0.13`
 - Collector: Promtail `2.9.4` → Loki `2.9.4` (`job="cowrie"`), Grafana `10.2.3`
 
@@ -14,7 +14,7 @@ This manifest lets a reviewer re-derive `analysis/metrics.json`.
 
 | File | Lines |
 |---|---|
-| `cowrie.json` | 16,184 |
+| `cowrie.json` | 3,695 |
 | `cowrie.json.2026-08-27` | 964 |
 | `cowrie.json.2026-08-28` | 15,483 |
 | `cowrie.json.2026-08-29` | 17,457 |
@@ -139,6 +139,7 @@ This manifest lets a reviewer re-derive `analysis/metrics.json`.
 | `cowrie.json.2026-12-26` | 47,155 |
 | `cowrie.json.2026-12-27` | 38,858 |
 | `cowrie.json.2026-12-28` | 56,720 |
+| `cowrie.json.2026-12-29` | 27,724 |
 
 ## What is / is not in this repo
 
